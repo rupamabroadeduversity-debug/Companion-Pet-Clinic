@@ -1,19 +1,21 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 :root {
-  --bg: #f4fbfb;
-  --ink: #0f2f37;
-  --muted: #5d7a82;
-  --line: #cfe1e4;
-  --line-strong: #aacbd1;
-  --primary: #0d7180;
-  --primary-deep: #083b45;
-  --primary-soft: #dff3f6;
-  --accent: #f28564;
-  --warm: #fff3e8;
+  --bg: #f6fbfa;
+  --ink: #14353d;
+  --muted: #5c7b84;
+  --line: #cfe1e6;
+  --line-strong: #a8cad2;
+  --primary: #0f7a82;
+  --primary-deep: #0d4750;
+  --primary-soft: #def4f4;
+  --accent: #ef8c72;
+  --accent-soft: #ffe7de;
+  --warm: #fff3ec;
+  --mint: #edf8f4;
   --font-heading: 'Fraunces', serif;
-  --font-body: 'Outfit', sans-serif;
+  --font-body: 'Manrope', sans-serif;
   color: var(--ink);
   background: var(--bg);
   font-family: var(--font-body);
@@ -31,14 +33,21 @@ body {
   margin: 0;
   min-width: 320px;
   background:
-    radial-gradient(circle at top left, rgba(13, 113, 128, 0.14), transparent 24%),
-    radial-gradient(circle at top right, rgba(242, 133, 100, 0.18), transparent 20%),
-    linear-gradient(180deg, #f6fcfc 0%, #eef8f8 100%);
+    radial-gradient(circle at top left, rgba(15, 122, 130, 0.14), transparent 24%),
+    radial-gradient(circle at 82% 8%, rgba(239, 140, 114, 0.14), transparent 20%),
+    linear-gradient(180deg, #f9fdfc 0%, #eef8f6 100%);
 }
 
 a {
   color: inherit;
   text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
 }
 
 #root {
@@ -70,10 +79,10 @@ a {
     position: absolute;
     inset: 0;
     background-image:
-      linear-gradient(rgba(13, 113, 128, 0.045) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(13, 113, 128, 0.045) 1px, transparent 1px);
-    background-size: 84px 84px;
-    mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.95), transparent 82%);
+      linear-gradient(rgba(15, 122, 130, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15, 122, 130, 0.04) 1px, transparent 1px);
+    background-size: 92px 92px;
+    mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.98), transparent 84%);
     pointer-events: none;
   }
 
@@ -82,8 +91,8 @@ a {
     position: absolute;
     inset: 0;
     background:
-      radial-gradient(circle at 18% 18%, rgba(255, 255, 255, 0.7), transparent 16%),
-      radial-gradient(circle at 82% 22%, rgba(255, 255, 255, 0.55), transparent 18%);
+      radial-gradient(circle at 18% 18%, rgba(255, 255, 255, 0.76), transparent 16%),
+      radial-gradient(circle at 82% 22%, rgba(255, 255, 255, 0.56), transparent 18%);
     pointer-events: none;
   }
 
@@ -92,33 +101,32 @@ a {
     align-items: center;
     gap: 0.5rem;
     border-radius: 999px;
-    background: rgba(13, 113, 128, 0.1);
+    background: rgba(15, 122, 130, 0.1);
     padding: 0.55rem 0.95rem;
     font-size: 0.72rem;
-    font-weight: 700;
+    font-weight: 800;
     letter-spacing: 0.24em;
     text-transform: uppercase;
     color: var(--primary);
   }
 
   .nav-shell {
-    border: 1px solid rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.86);
     border-radius: 999px;
-    background:
-      linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.72));
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.78));
     box-shadow:
       0 18px 60px rgba(8, 61, 74, 0.12),
-      inset 0 1px 0 rgba(255, 255, 255, 0.72);
+      inset 0 1px 0 rgba(255, 255, 255, 0.76);
     backdrop-filter: blur(18px);
   }
 
   .brand-mark {
     display: grid;
-    height: 2.75rem;
-    width: 2.75rem;
+    height: 2.8rem;
+    width: 2.8rem;
     place-items: center;
     border-radius: 999px;
-    background: linear-gradient(135deg, var(--primary), #13a0b2);
+    background: linear-gradient(135deg, var(--primary), #15a4a1);
     color: white;
     box-shadow:
       0 14px 34px rgba(15, 109, 122, 0.28),
@@ -128,7 +136,7 @@ a {
   .nav-link {
     border-radius: 999px;
     padding: 0.7rem 1rem;
-    font-weight: 600;
+    font-weight: 700;
     transition:
       background 180ms ease,
       color 180ms ease,
@@ -136,7 +144,7 @@ a {
   }
 
   .nav-link:hover {
-    background: rgba(13, 113, 128, 0.08);
+    background: rgba(15, 122, 130, 0.08);
     color: var(--ink);
     transform: translateY(-1px);
   }
@@ -146,9 +154,10 @@ a {
     align-items: center;
     justify-content: center;
     gap: 0.65rem;
+    border: 0;
     border-radius: 999px;
-    padding: 0.98rem 1.55rem;
-    font-weight: 700;
+    padding: 1rem 1.55rem;
+    font-weight: 800;
     letter-spacing: 0.01em;
     transition:
       transform 180ms ease,
@@ -156,6 +165,7 @@ a {
       background 180ms ease,
       border-color 180ms ease,
       color 180ms ease;
+    cursor: pointer;
   }
 
   .btn:hover {
@@ -165,19 +175,20 @@ a {
   .btn:focus-visible,
   .nav-link:focus-visible,
   .contact-card:focus-visible,
-  .action-card:focus-visible,
-  .floating-whatsapp:focus-visible {
-    outline: 3px solid rgba(13, 113, 128, 0.18);
+  .testimonial-card:focus-visible,
+  .floating-whatsapp:focus-visible,
+  .input-shell:focus-visible {
+    outline: 3px solid rgba(15, 122, 130, 0.18);
     outline-offset: 3px;
   }
 
   .btn-compact {
-    padding: 0.78rem 1.15rem;
+    padding: 0.8rem 1.15rem;
     font-size: 0.92rem;
   }
 
   .btn-primary {
-    background: linear-gradient(135deg, var(--primary), #1398aa);
+    background: linear-gradient(135deg, var(--primary), #13a3ac);
     color: white;
     box-shadow:
       0 18px 40px rgba(15, 109, 122, 0.24),
@@ -189,16 +200,16 @@ a {
   }
 
   .btn-secondary {
-    border: 1px solid rgba(13, 113, 128, 0.18);
-    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(15, 122, 130, 0.16);
+    background: rgba(255, 255, 255, 0.84);
     color: var(--ink);
     box-shadow:
       0 12px 28px rgba(8, 61, 74, 0.06),
-      inset 0 1px 0 rgba(255, 255, 255, 0.8);
+      inset 0 1px 0 rgba(255, 255, 255, 0.86);
   }
 
   .btn-secondary:hover {
-    border-color: rgba(13, 113, 128, 0.42);
+    border-color: rgba(15, 122, 130, 0.34);
     color: var(--primary);
   }
 
@@ -238,6 +249,14 @@ a {
     border-color: rgba(255, 255, 255, 0.42);
   }
 
+  .btn-surface {
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--ink);
+    box-shadow:
+      0 12px 28px rgba(20, 53, 61, 0.08),
+      inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  }
+
   .btn-arrow {
     transition: transform 180ms ease;
   }
@@ -247,54 +266,70 @@ a {
   }
 
   .info-pill {
-    border: 1px solid rgba(13, 113, 128, 0.12);
+    border: 1px solid rgba(15, 122, 130, 0.12);
     border-radius: 999px;
     background: rgba(255, 255, 255, 0.76);
     padding: 0.7rem 1rem;
     box-shadow: 0 10px 24px rgba(8, 61, 74, 0.05);
   }
 
+  .mini-card,
+  .glass-card,
+  .testimonial-card,
+  .booking-form-shell {
+    backdrop-filter: blur(14px);
+  }
+
   .mini-card {
     border: 1px solid rgba(255, 255, 255, 0.84);
-    border-radius: 1.6rem;
-    background:
-      linear-gradient(180deg, rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.72));
+    border-radius: 1.7rem;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.74));
     padding: 1.15rem;
     box-shadow:
       0 18px 38px rgba(8, 61, 74, 0.08),
       inset 0 1px 0 rgba(255, 255, 255, 0.84);
-    backdrop-filter: blur(12px);
   }
 
-  .glass-card {
-    border: 1px solid rgba(255, 255, 255, 0.86);
+  .glass-card,
+  .testimonial-card,
+  .booking-form-shell {
+    border: 1px solid rgba(255, 255, 255, 0.88);
     border-radius: 2rem;
-    background:
-      linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.74));
-    padding: 1.5rem;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.74));
+    padding: 1.55rem;
     box-shadow:
       0 20px 55px rgba(8, 61, 74, 0.09),
-      inset 0 1px 0 rgba(255, 255, 255, 0.78);
-    backdrop-filter: blur(16px);
+      inset 0 1px 0 rgba(255, 255, 255, 0.8);
     transition:
       transform 220ms ease,
       box-shadow 220ms ease,
       border-color 220ms ease;
   }
 
-  .glass-card:hover {
+  .glass-card:hover,
+  .testimonial-card:hover {
     transform: translateY(-3px);
-    border-color: rgba(170, 203, 209, 0.7);
+    border-color: rgba(168, 202, 210, 0.74);
     box-shadow:
       0 28px 65px rgba(8, 61, 74, 0.11),
       inset 0 1px 0 rgba(255, 255, 255, 0.82);
   }
 
+  .section-shell {
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    border-radius: 2.3rem;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.3));
+    padding: 1.5rem;
+    box-shadow:
+      0 16px 48px rgba(8, 61, 74, 0.05),
+      inset 0 1px 0 rgba(255, 255, 255, 0.62);
+  }
+
   .service-card {
     border: 1px solid rgba(255, 255, 255, 0.82);
     border-radius: 2rem;
-    background:
-      linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(245, 252, 252, 0.92));
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(245, 252, 252, 0.92));
     padding: 1.6rem;
     box-shadow:
       0 22px 58px rgba(8, 61, 74, 0.08),
@@ -307,17 +342,30 @@ a {
 
   .service-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(170, 203, 209, 0.76);
+    border-color: rgba(168, 202, 210, 0.76);
     box-shadow:
       0 28px 68px rgba(8, 61, 74, 0.12),
       inset 0 1px 0 rgba(255, 255, 255, 0.9);
   }
 
-  .schedule-card {
-    border: 1px solid rgba(13, 113, 128, 0.12);
-    border-radius: 1.6rem;
-    background: rgba(248, 255, 255, 0.92);
-    padding: 1.25rem;
+  .path-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 2rem;
+    padding: 1.6rem;
+    box-shadow:
+      0 24px 62px rgba(8, 61, 74, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  }
+
+  .path-card-emergency {
+    background: linear-gradient(135deg, #f18d74, #ef785d);
+    color: white;
+  }
+
+  .path-card-routine {
+    background: linear-gradient(135deg, var(--primary-deep), #11606c);
+    color: white;
   }
 
   .hero-frame {
@@ -325,16 +373,35 @@ a {
     overflow: hidden;
     border: 1px solid rgba(255, 255, 255, 0.76);
     border-radius: 2.2rem;
-    background: linear-gradient(180deg, rgba(7, 44, 51, 0.86), rgba(7, 44, 51, 0.55));
-    padding: 0.8rem;
+    background: linear-gradient(180deg, rgba(7, 44, 51, 0.84), rgba(7, 44, 51, 0.6));
+    padding: 0.85rem;
     box-shadow: 0 28px 80px rgba(8, 61, 74, 0.26);
+  }
+
+  .hero-photo-grid {
+    display: grid;
+    gap: 0.85rem;
+  }
+
+  .hero-photo {
+    width: 100%;
+    border-radius: 1.6rem;
+    object-fit: cover;
+  }
+
+  .hero-photo-main {
+    aspect-ratio: 4 / 4.35;
+  }
+
+  .hero-photo-side {
+    aspect-ratio: 4 / 2.2;
   }
 
   .hero-overlay {
     position: absolute;
     border: 1px solid rgba(255, 255, 255, 0.14);
     border-radius: 1.5rem;
-    background: rgba(7, 44, 51, 0.54);
+    background: rgba(7, 44, 51, 0.56);
     padding: 1rem 1.1rem;
     backdrop-filter: blur(10px);
   }
@@ -352,65 +419,116 @@ a {
   .image-glow-left {
     left: -1rem;
     top: 2.5rem;
-    background: rgba(15, 109, 122, 0.26);
+    background: rgba(15, 122, 130, 0.28);
   }
 
   .image-glow-right {
     right: -0.75rem;
     top: 0;
-    background: rgba(242, 133, 100, 0.24);
+    background: rgba(239, 140, 114, 0.24);
+  }
+
+  .team-note {
+    border-radius: 1.7rem;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    background: rgba(255, 255, 255, 0.86);
+    padding: 1.25rem;
+  }
+
+  .team-point {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    border-radius: 1.3rem;
+    background: rgba(255, 255, 255, 0.68);
+    padding: 0.95rem 1rem;
+    color: var(--ink);
+  }
+
+  .testimonial-card-soft {
+    background: linear-gradient(180deg, rgba(237, 248, 244, 0.92), rgba(255, 255, 255, 0.76));
+  }
+
+  .booking-form-shell {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(240, 251, 252, 0.94));
+  }
+
+  .field-shell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .field-label {
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .input-shell {
+    width: 100%;
+    border: 1px solid rgba(15, 122, 130, 0.16);
+    border-radius: 1.15rem;
+    background: rgba(255, 255, 255, 0.94);
+    padding: 0.95rem 1rem;
+    color: var(--ink);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.84),
+      0 10px 20px rgba(8, 61, 74, 0.04);
+  }
+
+  .input-shell::placeholder {
+    color: rgba(92, 123, 132, 0.82);
+  }
+
+  .input-shell-textarea {
+    min-height: 8.5rem;
+    resize: vertical;
   }
 
   .booking-panel {
     border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 2rem;
-    background: linear-gradient(160deg, var(--primary-deep), #0f5d6a);
+    background: linear-gradient(160deg, var(--primary-deep), #0f6470);
     padding: 1.7rem;
     box-shadow: 0 24px 70px rgba(8, 61, 74, 0.22);
   }
 
-  .action-card {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
+  .schedule-card {
     border-radius: 1.6rem;
-    padding: 1.2rem 1.25rem;
-    transition:
-      transform 180ms ease,
-      box-shadow 180ms ease,
-      border-color 180ms ease,
-      background 180ms ease;
+    padding: 1.25rem;
   }
 
-  .action-card:hover {
-    transform: translateY(-1px);
-  }
-
-  .action-card-light {
-    background: rgba(255, 255, 255, 0.94);
-    box-shadow:
-      0 14px 32px rgba(7, 44, 51, 0.12),
-      inset 0 1px 0 rgba(255, 255, 255, 0.9);
-  }
-
-  .action-card-dark {
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    background:
-      linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.08));
-  }
-
-  .action-card-outline {
+  .schedule-card-dark {
     border: 1px solid rgba(255, 255, 255, 0.12);
-    background: rgba(255, 255, 255, 0.92);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.84);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.08));
+  }
+
+  .emergency-inline-card {
+    border-radius: 1.7rem;
+    background: var(--warm);
+    padding: 1.3rem;
+    box-shadow:
+      0 16px 32px rgba(20, 53, 61, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.84);
+  }
+
+  .faq-card {
+    border: 1px solid rgba(255, 255, 255, 0.82);
+    border-radius: 1.7rem;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(245, 252, 252, 0.88));
+    padding: 1.4rem;
+    box-shadow:
+      0 18px 44px rgba(8, 61, 74, 0.07),
+      inset 0 1px 0 rgba(255, 255, 255, 0.88);
   }
 
   .contact-card {
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 1.6rem;
-    background:
-      linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.07));
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.07));
     padding: 1.1rem 1.15rem;
     transition:
       background 180ms ease,
@@ -424,26 +542,14 @@ a {
     border-color: rgba(255, 255, 255, 0.18);
   }
 
-  .section-shell {
-    position: relative;
-    border: 1px solid rgba(255, 255, 255, 0.72);
-    border-radius: 2.25rem;
-    background:
-      linear-gradient(180deg, rgba(255, 255, 255, 0.46), rgba(255, 255, 255, 0.28));
-    padding: 1.5rem;
-    box-shadow:
-      0 16px 48px rgba(8, 61, 74, 0.05),
-      inset 0 1px 0 rgba(255, 255, 255, 0.6);
-  }
-
   .emergency-shell {
     border: 1px solid rgba(255, 255, 255, 0.16);
     border-radius: 2rem;
     background:
-      linear-gradient(135deg, var(--accent), #f07f62),
+      linear-gradient(135deg, var(--accent), #ef7c63),
       radial-gradient(circle at top right, rgba(255, 255, 255, 0.2), transparent 28%);
     box-shadow:
-      0 25px 80px rgba(240, 127, 98, 0.28),
+      0 25px 80px rgba(239, 124, 99, 0.28),
       inset 0 1px 0 rgba(255, 255, 255, 0.16);
   }
 
@@ -456,9 +562,9 @@ a {
     align-items: center;
     gap: 0.55rem;
     border-radius: 999px;
-    background: linear-gradient(135deg, var(--primary), #12a17d);
+    background: linear-gradient(135deg, var(--primary), #13a17f);
     padding: 0.95rem 1.2rem;
-    font-weight: 700;
+    font-weight: 800;
     color: white;
     box-shadow: 0 18px 44px rgba(15, 109, 122, 0.3);
     transition: transform 180ms ease, box-shadow 180ms ease;
@@ -470,11 +576,18 @@ a {
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .section-shell {
-    padding: 1rem;
+    padding: 1.1rem;
   }
 
+  .hero-overlay {
+    position: static;
+    margin-top: 0.85rem;
+  }
+}
+
+@media (max-width: 640px) {
   .floating-whatsapp {
     left: 1rem;
     justify-content: center;
@@ -485,6 +598,12 @@ a {
   .hero-frame,
   .floating-whatsapp {
     animation: lift-in 700ms ease both;
+  }
+
+  .service-card,
+  .testimonial-card,
+  .faq-card {
+    animation: lift-in 820ms ease both;
   }
 
   .image-glow-left {
